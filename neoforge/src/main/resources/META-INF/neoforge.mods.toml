@@ -7,7 +7,7 @@ issueTrackerURL="https://github.com/bl4ckscor3/Sit/issues"
     displayName="${mod_name}"
     description='''${description}'''
     displayURL="https://www.curseforge.com/minecraft/mc-mods/sit"
-    logoFile="assets/${mod_id}/icon.png"
+    iconFile="assets/${mod_id}/icon.png"
     authors="${mod_author}"
 
 [[mixins]]

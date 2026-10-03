@@ -26,7 +26,7 @@ public class NeoEntrypoint implements Platform {
 	public NeoEntrypoint(ModContainer modContainer, IEventBus modBus) {
 		this.modBus = modBus;
 		Sit.initialize(this);
-		modContainer.registerConfig(ModConfig.Type.SERVER, Configuration.CONFIG_SPEC);
+		modContainer.registerConfig(ModConfig.Type.SYNCED, Configuration.CONFIG_SPEC);
 	}
 
 	@Override
